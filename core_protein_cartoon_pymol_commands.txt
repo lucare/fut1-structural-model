@@ -1,0 +1,89 @@
+### Core protein ###
+# residues 76-354 for the core structure 
+# Use with PyMOL session (.pse file)
+# You can cut and paste each section in to PyMOL command line.
+# Shows the cartoon of the protein with key residue colored.
+
+# set the view in Figure 1B
+set_view (\
+	 0.428120375,    0.800546348,    0.419330567,\
+	-0.184383661,   -0.376867354,    0.907729328,\
+	 0.884710670,   -0.465935230,   -0.013736989,\
+	-0.000004075,   -0.000001647, -173.573333740,\
+	 5.469679356,    0.414799452,    0.295654058,\
+   144.328186035,  202.818695068,  -20.000000000 )
+
+# wt cartoon (Figure 1B)
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable wt_full
+hide everything, wt_full
+show cartoon, wt_full and resi 76-354
+show spheres, wt_full and resi 228+262+232+263
+color gray80, wt_full
+color green, wt_full and resi 263
+color skyblue, wt_full and resi 228
+color deeppurple, wt_full and resi 232
+color orange, wt_full and resi 262
+
+# 263Lys Cartoon
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 263Lys_full
+hide everything, 263Lys_full
+show cartoon, 263Lys_full and resi 76-354
+show spheres, 263Lys_full and resi 263
+color gray80, 263Lys_full
+color green, 263Lys_full and resi 263
+
+# 228Ile Cartoon
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 228Ile_full
+hide everything, 228Ile_full
+show cartoon, 228Ile_full and resi 76-354
+show spheres, 228Ile_full and resi 228
+color gray80, 228Ile_full
+color skyblue, 228Ile_full and resi 228
+
+# 232Arg Cartoon
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 228Ile_full
+hide everything, 228Ile_full
+show cartoon, 228Ile_full and resi 76-354
+show spheres, 228Ile_full and resi 232
+color gray80, 228Ile_full
+color deeppurple, 228Ile_full and resi 232
+
+# 262Lys Cartoon
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 262Lys_full
+hide everything, 262Lys_full
+show cartoon, 262Lys_full and resi 76-354
+show spheres, 262Lys_full and resi 262
+color gray80, 262Lys_full
+color orange, 262Lys_full and resi 262
+
+# 263His Cartoon
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 263His_full
+hide everything, 263His_full
+show cartoon, 263His_full and resi 76-354
+show spheres, 263His_full and resi 263
+color gray80, 263His_full
+color green, 263His_full and resi 263

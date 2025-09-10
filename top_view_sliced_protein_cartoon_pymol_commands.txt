@@ -1,0 +1,89 @@
+### Top View ###
+# residues 213-281, 293-354 for top view sliced (already removed in the *_sliced2 objects. 
+# Use with PyMOL session (.pse file)
+# You can cut and paste each section in to PyMOL command line.
+# Shows the cartoon of the protein with key residue colored.
+
+# set the view in Figure 2
+set_view (\
+	0.337760448,   -0.164954424,    0.926664948,\
+	-0.374656916,   -0.926722109,   -0.028405579,\
+	0.863438785,   -0.337584704,   -0.374812335,\
+	-0.000020712,    0.000085928, -135.019424438,\
+	-7.815773964,    5.716004372,    2.784263134,\
+	95.937736511,  174.100921631,  -20.000000000 )
+
+# wt Cartoon (Figure 1C, Figure 2A)
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable wt_sliced2
+hide everything, wt_sliced2
+show cartoon, wt_sliced2 and resi 76-354
+show spheres, wt_sliced2 and resi 228+262+232+263
+color gray80, wt_sliced2
+color green, wt_sliced2 and resi 263
+color skyblue, wt_sliced2 and resi 228
+color deeppurple, wt_sliced2 and resi 232
+color orange, wt_sliced2 and resi 262
+
+# 263Lys Cartoon (Figure 2B)
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 263Lys_sliced2
+hide everything, 263Lys_sliced2
+show cartoon, 263Lys_sliced2 and resi 76-354
+show spheres, 263Lys_sliced2 and resi 263
+color gray80, 263Lys_sliced2
+color green, 263Lys_sliced2 and resi 263
+
+# 228Ile Cartoon (Figure 2C)
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 228Ile_sliced2
+hide everything, 228Ile_sliced2
+show cartoon, 228Ile_sliced2 and resi 76-354
+show spheres, 228Ile_sliced2 and resi 228
+color gray80, 228Ile_sliced2
+color skyblue, 228Ile_sliced2 and resi 228
+
+# 232Arg Cartoon (Figure 2D)
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 228Ile_sliced2
+hide everything, 228Ile_sliced2
+show cartoon, 228Ile_sliced2 and resi 76-354
+show spheres, 228Ile_sliced2 and resi 232
+color gray80, 228Ile_sliced2
+color deeppurple, 228Ile_sliced2 and resi 232
+
+# 262Lys Cartoon (Figure 2E)
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 262Lys_sliced2
+hide everything, 262Lys_sliced2
+show cartoon, 262Lys_sliced2 and resi 76-354
+show spheres, 262Lys_sliced2 and resi 262
+color gray80, 262Lys_sliced2
+color orange, 262Lys_sliced2 and resi 262
+
+# 263His Cartoon (Figure 2F)
+disable
+enable GDP_vina_docked
+enable L-Fucose_manual
+enable GlcNAc_Gal_manual
+enable 263His_sliced2
+hide everything, 263His_sliced2
+show cartoon, 263His_sliced2 and resi 76-354
+show spheres, 263His_sliced2 and resi 263
+color gray80, 263His_sliced2
+color green, 263His_sliced2 and resi 263
